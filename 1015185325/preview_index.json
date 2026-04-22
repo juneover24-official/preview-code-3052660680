@@ -1,0 +1,175 @@
+{
+  "qq_number": "3052660680",
+  "group_number": "1015185325",
+  "updated_at": "2026-04-22T16:19:21.590647",
+  "skins": [
+    {
+      "name": "旧梦生花",
+      "file": "旧梦生花.bds",
+      "thumb": "旧梦生花.bds_py_26_light_thumb.png",
+      "full": "旧梦生花.bds_py_26_light.png"
+    },
+    {
+      "name": "白翼祷告",
+      "file": "白翼祷告.bds",
+      "thumb": "白翼祷告.bds_py_26_light_thumb.png",
+      "full": "白翼祷告.bds_py_26_light.png"
+    },
+    {
+      "name": "魔法少女小圆",
+      "file": "魔法少女小圆.bds",
+      "thumb": "魔法少女小圆.bds_py_26_light_thumb.png",
+      "full": "魔法少女小圆.bds_py_26_light.png"
+    },
+    {
+      "name": "泛用兔（漂浮带环身版）",
+      "file": "泛用兔漂浮带环身版.bds",
+      "thumb": "泛用兔漂浮带环身版.bds_py_26_light_thumb.png",
+      "full": "泛用兔漂浮带环身版.bds_py_26_light.png"
+    },
+    {
+      "name": "純白の誓い",
+      "file": "純白の誓い雷霆版.bds",
+      "thumb": "純白の誓い雷霆版.bds_py_26_light_thumb.png",
+      "full": "純白の誓い雷霆版.bds_py_26_light.png"
+    },
+    {
+      "name": "青空の約束",
+      "file": "青空の約束融.bds",
+      "thumb": "青空の約束融.bds_py_26_light_thumb.png",
+      "full": "青空の約束融.bds_py_26_light.png"
+    },
+    {
+      "name": "蓝调失格",
+      "file": "蓝调失格.bds",
+      "thumb": "蓝调失格.bds_py_26_light_thumb.png",
+      "full": "蓝调失格.bds_py_26_light.png"
+    },
+    {
+      "name": "青空の約束",
+      "file": "青空の約束彩.bds",
+      "thumb": "青空の約束彩.bds_py_26_light_thumb.png",
+      "full": "青空の約束彩.bds_py_26_light.png"
+    },
+    {
+      "name": "青空の約束",
+      "file": "青空の約束彩背景二.bds",
+      "thumb": "青空の約束彩背景二.bds_py_26_light_thumb.png",
+      "full": "青空の約束彩背景二.bds_py_26_light.png"
+    },
+    {
+      "name": "青空の約束",
+      "file": "青空の約束融背景二.bds",
+      "thumb": "青空の約束融背景二.bds_py_26_light_thumb.png",
+      "full": "青空の約束融背景二.bds_py_26_light.png"
+    },
+    {
+      "name": "純白の誓い",
+      "file": "純白の誓い.bds",
+      "thumb": "純白の誓い.bds_py_26_light_thumb.png",
+      "full": "純白の誓い.bds_py_26_light.png"
+    },
+    {
+      "name": "泛用兔（漂浮带环身版）",
+      "file": "泛用兔有漂浮有前景.bds",
+      "thumb": "泛用兔有漂浮有前景.bds_py_26_light_thumb.png",
+      "full": "泛用兔有漂浮有前景.bds_py_26_light.png"
+    },
+    {
+      "name": "新年快乐",
+      "file": "新年快乐.bds",
+      "thumb": "新年快乐.bds_py_26_light_thumb.png",
+      "full": "新年快乐.bds_py_26_light.png"
+    },
+    {
+      "name": "雾间序章",
+      "file": "雾间序章.bds",
+      "thumb": "雾间序章.bds_py_26_light_thumb.png",
+      "full": "雾间序章.bds_py_26_light.png"
+    },
+    {
+      "name": "期の底包",
+      "file": "蓝调失格.bdi",
+      "thumb": "蓝调失格.bdi_py_26_light_thumb.png",
+      "full": "蓝调失格.bdi_py_26_light.png"
+    },
+    {
+      "name": "期の底包",
+      "file": "白翼祷告.bdi",
+      "thumb": "白翼祷告.bdi_py_26_light_thumb.png",
+      "full": "白翼祷告.bdi_py_26_light.png"
+    },
+    {
+      "name": "純白の誓い",
+      "file": "純白の誓い雷霆版.bdi",
+      "thumb": "純白の誓い雷霆版.bdi_py_26_light_thumb.png",
+      "full": "純白の誓い雷霆版.bdi_py_26_light.png"
+    },
+    {
+      "name": "魔法少女小圆",
+      "file": "魔法少女小圆.bdi",
+      "thumb": "魔法少女小圆.bdi_py_26_light_thumb.png",
+      "full": "魔法少女小圆.bdi_py_26_light.png"
+    },
+    {
+      "name": "泛用兔（漂浮带环身版）",
+      "file": "泛用兔有漂浮有前景.bdi",
+      "thumb": "泛用兔有漂浮有前景.bdi_py_26_light_thumb.png",
+      "full": "泛用兔有漂浮有前景.bdi_py_26_light.png"
+    },
+    {
+      "name": "雾间序章",
+      "file": "雾间序章.bdi",
+      "thumb": "雾间序章.bdi_py_26_light_thumb.png",
+      "full": "雾间序章.bdi_py_26_light.png"
+    },
+    {
+      "name": "青空の約束",
+      "file": "青空の約束融背景二.bdi",
+      "thumb": "青空の約束融背景二.bdi_py_26_light_thumb.png",
+      "full": "青空の約束融背景二.bdi_py_26_light.png"
+    },
+    {
+      "name": "新年快乐",
+      "file": "新年快乐.bdi",
+      "thumb": "新年快乐.bdi_py_26_light_thumb.png",
+      "full": "新年快乐.bdi_py_26_light.png"
+    },
+    {
+      "name": "青空の約束",
+      "file": "青空の約束彩.bdi",
+      "thumb": "青空の約束彩.bdi_py_26_light_thumb.png",
+      "full": "青空の約束彩.bdi_py_26_light.png"
+    },
+    {
+      "name": "青空の約束",
+      "file": "青空の約束彩融.bdi",
+      "thumb": "青空の約束彩融.bdi_py_26_light_thumb.png",
+      "full": "青空の約束彩融.bdi_py_26_light.png"
+    },
+    {
+      "name": "泛用兔（漂浮带环身版）",
+      "file": "泛用兔漂浮带环身版.bdi",
+      "thumb": "泛用兔漂浮带环身版.bdi_py_26_light_thumb.png",
+      "full": "泛用兔漂浮带环身版.bdi_py_26_light.png"
+    },
+    {
+      "name": "青空の約束",
+      "file": "青空の約束彩背景二.bdi",
+      "thumb": "青空の約束彩背景二.bdi_py_26_light_thumb.png",
+      "full": "青空の約束彩背景二.bdi_py_26_light.png"
+    },
+    {
+      "name": "旧梦生花",
+      "file": "旧梦生花.bdi",
+      "thumb": "旧梦生花.bdi_py_26_light_thumb.png",
+      "full": "旧梦生花.bdi_py_26_light.png"
+    },
+    {
+      "name": "純白の誓い",
+      "file": "純白の誓い.bdi",
+      "thumb": "純白の誓い.bdi_py_26_light_thumb.png",
+      "full": "純白の誓い.bdi_py_26_light.png"
+    }
+  ]
+}
