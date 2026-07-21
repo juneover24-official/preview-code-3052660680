@@ -1,7 +1,7 @@
 {
   "qq_number": "3052660680",
   "group_number": "1015185325",
-  "updated_at": "2026-04-23T15:52:38.337411",
+  "updated_at": "2026-07-21T15:17:05+00:00",
   "skins": [
     {
       "name": "期の底包",
@@ -170,6 +170,12 @@
       "file": "雾间序章.bds",
       "thumb": "雾间序章.bds_py_26_light_thumb.png",
       "full": "雾间序章.bds_py_26_light.png"
+    },
+    {
+      "name": "相思",
+      "file": "相思.bdi",
+      "thumb": "相思.bdi_py_26_light_thumb.png",
+      "full": "相思.bdi_py_26_light_thumb.png"
     }
   ]
 }
